@@ -7,7 +7,7 @@ Permalinks:
 
 	http://steamcommunity.com/profiles/76561197961584837
 
-	ht	tp://steamcommunity.com/profiles/76561197961956467
+	http://steamcommunity.com/profiles/76561197961956467
 
 	http://steamcommunity.com/profiles/76561197962430349
 
